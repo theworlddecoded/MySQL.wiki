@@ -1,0 +1,25 @@
+```mysql
+select version();
+```
+____
+5.7.20-0ubuntu0.16.04.1
+____
+
+```mysql
+select id,category_name from categories group by category_name;
+```
+____
+SELECT list is not in GROUP BY clause and contains nonaggregated column
+____
+
+This error is because the result column *id* has space for one single value and we must tell him what to pick.
+
+=== Options 
+. simulate how older versions of MySQL used this column
+```mysql
+select ANY_VALUE(id),category_name from categories group by category_name;
+```
+. use the column with a function that returns only one value
+```mysql
+select count(id),category_name from categories group by category_name;
+```
