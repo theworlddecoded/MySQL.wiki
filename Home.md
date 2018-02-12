@@ -1,8 +1,10 @@
-#### 2016-05-13
+#### 13-05-2016
 [why use CONCAT_WS instead of CONCAT](https://github.com/theworlddecoded/mysql/wiki/why-use-concat_ws-instead-of-concat)
 
-
 ***
+
+#### 18-01-2018
+[select list is not in GROUP BY clause and contains nonaggregated column](https://github.com/theworlddecoded/mysql/wiki/SELECT-list-is-not-in-GROUP-BY-clause-and-contains-nonaggregated-column)
 
 
 #### MySQLi basics
