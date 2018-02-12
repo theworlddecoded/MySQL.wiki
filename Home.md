@@ -8,6 +8,11 @@
 
 ***
 
+#### 03-05-2015
+[best practices](https://github.com/theworlddecoded/mysql/wiki/best-practices)
+
+***
+
 #### 03-11-2011
 [create UTF8 database](https://github.com/theworlddecoded/mysql/wiki/create-UTF-8-database)
 
