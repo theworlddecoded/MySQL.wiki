@@ -13,13 +13,10 @@
 
 ***
 
+#### 21-04-2012
+[how to list the column names of a table](https://github.com/theworlddecoded/mysql/wiki/How-to-list-the-column-names-of-a-table)
+
 #### 03-11-2011
 [create UTF8 database](https://github.com/theworlddecoded/mysql/wiki/create-UTF-8-database)
 
 ***
-
-#### MySQLi basics
-http://www.sanwebe.com/2013/03/basic-php-mysqli-usage
-
-#### PDO vs MySQLi
-https://code.tutsplus.com/tutorials/pdo-vs-mysqli-which-should-you-use--net-24059
