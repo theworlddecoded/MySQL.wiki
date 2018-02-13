@@ -16,6 +16,8 @@
 #### 21-04-2012
 [how to list the column names of a table](https://github.com/theworlddecoded/mysql/wiki/How-to-list-the-column-names-of-a-table)
 
+***
+
 #### 03-11-2011
 [create UTF8 database](https://github.com/theworlddecoded/mysql/wiki/create-UTF-8-database)
 
