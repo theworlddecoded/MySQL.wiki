@@ -3,6 +3,11 @@
 
 ***
 
+#### 10-01-2017
+[on duplicate key increment a counter column](https://github.com/theworlddecoded/mysql/wiki/on-duplicate-key-increment-a-counter-column)
+
+***
+
 #### 13-05-2016
 [why use CONCAT_WS instead of CONCAT](https://github.com/theworlddecoded/mysql/wiki/why-use-concat_ws-instead-of-concat)
 
