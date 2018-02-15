@@ -18,6 +18,11 @@
 
 ***
 
+#### 30-06-2015
+[list the tables from a database , name and size](https://github.com/theworlddecoded/mysql/wiki/list-the-tables-from-a-database-,-name-and-size)
+
+***
+
 #### 03-05-2015
 [best practices](https://github.com/theworlddecoded/mysql/wiki/best-practices)
 
