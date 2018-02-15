@@ -37,3 +37,8 @@
 [create UTF8 database](https://github.com/theworlddecoded/mysql/wiki/create-UTF-8-database)
 
 ***
+
+#### 20-09-2010
+[remove duplicates from a table](https://github.com/theworlddecoded/mysql/wiki/remove-duplicates-from-a-table)
+
+***
