@@ -13,6 +13,11 @@
 
 ***
 
+#### 22-09-2015
+[how to delete records from a table without the ones from the last 7 days](https://github.com/theworlddecoded/mysql/wiki/how-to-delete-records-from-a-table-without-the-ones-from-the-last-7-days)
+
+***
+
 #### 03-05-2015
 [best practices](https://github.com/theworlddecoded/mysql/wiki/best-practices)
 
