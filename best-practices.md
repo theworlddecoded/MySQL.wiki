@@ -16,3 +16,5 @@ select * from test where column!='1'
 ```mysql
 select * from test where column is null
 ```
+#### USE InnoDB engine
+> If you have a JOIN with (MyISAM and InnoDB) it will use "TABLE LOCK" because of that MyISAM
