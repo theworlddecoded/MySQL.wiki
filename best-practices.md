@@ -10,11 +10,11 @@
 * 0
 * NULL
 ```mysql
-select * from test where column!='1'
+SELECT * FROM test WHERE column!='1'
 ```
 > the null value is not returned ... this is the only query that will return that value
 ```mysql
-select * from test where column is null
+SELECT * FROM test WHERE column is null
 ```
 #### USE InnoDB engine
 > If you have a JOIN with (MyISAM and InnoDB) it will use "TABLE LOCK"
