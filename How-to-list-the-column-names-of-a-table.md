@@ -1,9 +1,9 @@
-> replace "HERE_DATABASE_NAME"
+> replace "DATABASE_NAME"
 
-> replace "HERE_TABLE_NAME"
+> replace "TABLE_NAME"
 
 ```mysql
 SELECT column_name 
 FROM information_schema.columns 
-WHERE table_schema = "HERE_DATABASE_NAME" AND table_name LIKE "HERE_TABLE_NAME%";
+WHERE table_schema = "DATABASE_NAME" AND table_name LIKE "TABLE_NAME%";
 ```
