@@ -9,3 +9,9 @@ GRANT ALL ON site1.* TO 'user1'@'localhost';
 GRANT ALL ON site2.* TO 'user2'@'localhost';
 
 FLUSH PRIVILEGES;
+```
+
+#### If you need to change the password:
+```mysql
+ALTER USER 'user1'@'localhost' IDENTIFIED BY 'the_new_password';
+```
