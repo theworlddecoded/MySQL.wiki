@@ -1,3 +1,8 @@
+#### 03-01-2024
+[MySQL Functions](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html)
+
+*** 
+
 #### 18-01-2018
 [select list is not in GROUP BY clause and contains nonaggregated column](https://github.com/theworlddecoded/mysql/wiki/SELECT-list-is-not-in-GROUP-BY-clause-and-contains-nonaggregated-column)
 
